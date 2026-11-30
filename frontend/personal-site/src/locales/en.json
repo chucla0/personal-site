@@ -43,7 +43,7 @@
     "codex_problem": "A social network for students: post questions with code, follow people, talk in real time and have a private space for each school. It was my DAW final project.",
     "codex_did": "In a team of four, I built most of the Laravel API (posts, Google sign-in, search, schools and notifications) and the deployment with Docker and GitHub Actions. I also worked on the interface.",
     "codex_hard": "Getting notifications to arrive instantly. The Laravel API publishes them to Redis and a separate Socket.io server delivers them to each connected user.",
-    "codex_state": "The code is public. The online version is being prepared.",
+    "codex_state": "The code is public and there is an online demo: you get in with one click on a sample account, no sign-up needed. The data resets every time the server starts, and the first load can take up to a minute.",
     "view_more": "See the project",
     "next": "Next",
     "sample": "Real interface with sample data.",

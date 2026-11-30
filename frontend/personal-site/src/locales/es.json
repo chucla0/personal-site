@@ -43,7 +43,7 @@
     "codex_problem": "Una red social para estudiantes: publicar dudas con código, seguir a gente, hablar en tiempo real y tener un espacio privado para cada centro. Fue mi proyecto final de DAW.",
     "codex_did": "En un equipo de cuatro, hice la mayor parte de la API en Laravel (publicaciones, acceso con Google, búsqueda, centros y notificaciones) y el despliegue con Docker y GitHub Actions. También trabajé en la interfaz.",
     "codex_hard": "Que las notificaciones lleguen al momento. La API en Laravel las publica en Redis y un servidor de Socket.io, aparte, las reparte a cada usuario conectado.",
-    "codex_state": "El código es público. La versión en línea está en preparación.",
+    "codex_state": "El código es público y hay una demo en línea: entras con un clic en una cuenta de ejemplo, sin registrarte. Los datos se reinician cada vez que el servidor arranca, y la primera carga puede tardar hasta un minuto.",
     "view_more": "Ver la ficha",
     "next": "Siguiente",
     "sample": "Interfaz real con datos de ejemplo.",
