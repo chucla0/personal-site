@@ -16,7 +16,7 @@
     "study_title": "Studies",
     "study": "Graduate in cross-platform (DAM) and web (DAW) application development. Codex was my final project.",
     "work_title": "I work with",
-    "work": "Vue, React and Node.js, REST APIs and microservices, and MySQL, PostgreSQL or MongoDB. I deploy with Docker and GitHub Actions.",
+    "work": "Vue, React and Next.js with TypeScript on the front end; Node.js and Laravel (PHP) on the server, with REST APIs and microservices; and MySQL, PostgreSQL or MongoDB. I deploy with Docker and GitHub Actions.",
     "also_title": "Also",
     "also": "During my internship I worked mainly on the design of the new Casulab website, and I have made Unity games, with Mirror multiplayer and Steamworks integration."
   },

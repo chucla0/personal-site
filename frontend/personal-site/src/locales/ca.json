@@ -16,7 +16,7 @@
     "study_title": "Estudis",
     "study": "Graduat en Desenvolupament d'Aplicacions Multiplataforma (DAM) i Web (DAW). Codex va ser el meu projecte final.",
     "work_title": "Treballo amb",
-    "work": "Vue, React i Node.js, API REST i microserveis, i MySQL, PostgreSQL o MongoDB. Desplego amb Docker i GitHub Actions.",
+    "work": "Vue, React i Next.js amb TypeScript a la interfície; Node.js i Laravel (PHP) al servidor, amb API REST i microserveis; i MySQL, PostgreSQL o MongoDB. Desplego amb Docker i GitHub Actions.",
     "also_title": "També",
     "also": "Durant les meves pràctiques em vaig ocupar sobretot del disseny del nou web de Casulab, i he creat videojocs amb Unity, amb multijugador en Mirror i integració amb Steamworks."
   },
